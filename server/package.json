@@ -1,0 +1,17 @@
+{
+  "name": "ai-chat-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch --env-file=.env index.js",
+    "start": "node --env-file=.env index.js",
+    "smoke": "node --env-file=.env smoke-test.js",
+    "burst": "node burst-test.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "mathjs": "^15.2.0",
+    "openai": "^7.59.0"
+  }
+}
