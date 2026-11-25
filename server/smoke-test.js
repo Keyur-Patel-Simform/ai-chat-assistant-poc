@@ -1,10 +1,9 @@
-// Phase 0 — Smoke test.
-// Makes 2 small REAL requests to the provider to verify our assumptions
-// BEFORE we build the app on top of them:
-//   1. Plain streaming works, and where token usage appears in the stream.
-//   2. Tool calling works WHILE streaming (tool_call deltas arrive in pieces).
+// Smoke test: verifies the configured model supports what the app needs.
+// Makes 2 small real requests:
+//   1. Plain streaming, and where token usage appears in the stream.
+//   2. Tool calling while streaming.
 //
-// Run:  npm run smoke     (uses about 2 requests / ~1k tokens of free quota)
+// Run:  npm run smoke     (about 2 requests / ~1k tokens of free quota)
 
 import OpenAI from 'openai';
 

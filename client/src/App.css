@@ -42,8 +42,6 @@ body { margin: 0; background: var(--bg); }
 .header {
   padding: 16px 0 12px;
   border-bottom: 1px solid var(--border);
-}
-.header {
   display: flex;
   align-items: baseline;
   justify-content: space-between;
@@ -54,7 +52,7 @@ body { margin: 0; background: var(--bg); }
 .model { font-size: 0.75rem; color: var(--muted); font-family: ui-monospace, Consolas, monospace; }
 .header-right { display: flex; align-items: center; gap: 10px; }
 .session-usage { font-size: 0.8rem; color: var(--muted); cursor: help; }
-.clear-btn {
+.header-btn {
   padding: 4px 12px;
   border: 1px solid var(--border);
   border-radius: 8px;
@@ -64,7 +62,7 @@ body { margin: 0; background: var(--bg); }
   font-size: 0.8rem;
   cursor: pointer;
 }
-.clear-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.header-btn:disabled { opacity: 0.5; cursor: not-allowed; }
 
 /* Structured-output summary card */
 .summary-card {

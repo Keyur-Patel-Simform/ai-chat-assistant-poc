@@ -198,11 +198,11 @@ export default function App() {
             Session: {sessionTokens.toLocaleString()} tokens · Est. cost {freeTier ? '$0.00' : 'n/a'}{' '}
             {freeTier && <span className="free-tag">free tier ⓘ</span>}
           </div>
-          <button className="clear-btn" onClick={summarize} disabled={busy || !hasConversation}>
+          <button className="header-btn" onClick={summarize} disabled={busy || !hasConversation}>
             {summarizing ? 'Summarizing…' : 'Summarize'}
           </button>
           <button
-            className="clear-btn"
+            className="header-btn"
             onClick={clearConversation}
             disabled={busy || (messages.length === 0 && !error)}
           >

@@ -26,7 +26,7 @@ if (!process.env.GROQ_API_KEY) {
 const client = new OpenAI({
   apiKey: process.env.GROQ_API_KEY, // stays on the server, never sent to the browser
   baseURL: process.env.AI_BASE_URL || 'https://api.groq.com/openai/v1',
-  maxRetries: 0, // SDK retries OFF — we implement our own below (withRetry) to learn it
+  maxRetries: 0, // SDK retries off: withRetry() below handles retry-after, logging and fail-fast
 });
 
 // ---------------------------------------------------------------------------
